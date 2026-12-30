@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KlipStudio - Gizlilik Politikası</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.65;
+            color: #1f2937;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background: #f3f4f6;
+        }
+        main {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        }
+        h1 {
+            margin: 0 0 8px;
+            font-size: 1.75rem;
+            color: #111827;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+        h2 {
+            margin: 26px 0 10px;
+            font-size: 1.15rem;
+            color: #111827;
+        }
+        p, li {
+            font-size: 0.98rem;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 8px 0;
+        }
+        .meta {
+            color: #4b5563;
+            font-size: 0.92rem;
+            margin-bottom: 18px;
+        }
+        footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.88rem;
+            color: #6b7280;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>KlipStudio – Gizlilik Politikası</h1>
+        <p class="meta"><strong>Son Güncelleme:</strong> 30 Aralık 2026 &nbsp;|&nbsp; <strong>Uygulama:</strong> KlipStudio</p>
+
+        <p>Bu Gizlilik Politikası, <strong>KlipStudio</strong> mobil uygulamasını ("Uygulama") kullandığınızda hangi bilgilerin işlendiğini, nasıl korunduğunu ve haklarınızı açıklar.</p>
+
+        <h2>1. İzinler ve İşlenen Veriler</h2>
+        <ul>
+            <li><strong>Medya ve Depolama Erişimi:</strong> Video, fotoğraf ve ses dosyalarını içe aktarmak, düzenlemek ve dışa aktarılan çıktıları cihazınıza kaydetmek için kullanılır.</li>
+            <li><strong>Tanılama ve Performans Verileri:</strong> Çökme raporları, cihaz modeli ve işletim sistemi sürümü gibi teknik veriler kararlılığı artırmak amacıyla toplanabilir.</li>
+        </ul>
+
+        <h2>2. Yerel İşleme</h2>
+        <p>Düzenlediğiniz medya dosyaları cihazınızda işlenir. Uygulama geliştiricisi bu dosyaları kendi sunucularına yüklemez veya üçüncü kişilerle paylaşmaz.</p>
+
+        <h2>3. Ücretli Sürüm ve Abonelikler</h2>
+        <p>Uygulama şu an ücretsiz sunulabilir; ancak ileride tek seferlik satın alma, abonelik veya ücretli özellikler eklenebilir. Ödemeler mağaza altyapısı (örneğin Google Play Faturalandırma) üzerinden yürütülür; kart bilgileriniz tarafımızda saklanmaz.</p>
+
+        <h2>4. Üçüncü Taraf Hizmetler</h2>
+        <p>Altyapı, hata takibi veya reklam gösterimi kapsamında Google Play Hizmetleri, Firebase/Crashlytics veya AdMob gibi hizmetler kendi gizlilik politikaları uyarınca sınırlı teknik veri işleyebilir.</p>
+
+        <h2>5. Veri Saklama ve Güvenlik</h2>
+        <p>Teknik ve idari tedbirler uygulanır. Medya içerikleriniz cihazınızda kaldığı sürece saklama ve silme kontrolü sizdedir.</p>
+
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan kişisel veri toplamaz.</p>
+
+        <h2>7. Politika Güncellemeleri</h2>
+        <p>Yeni özellikler veya ödeme/hesap sistemleri eklendiğinde bu metin güncellenir ve yayınlandığı tarihte yürürlüğe girer.</p>
+
+        <h2>8. İletişim</h2>
+        <p>Gizlilik talepleri ve sorular için: <a href="mailto:tcmarasal@gmail.com">tcmarasal@gmail.com</a></p>
+
+        <footer>KlipStudio &copy; 2026</footer>
+    </main>
+</body>
+</html>
